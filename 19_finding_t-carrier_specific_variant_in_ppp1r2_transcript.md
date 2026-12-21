@@ -1,3 +1,31 @@
+We used the following genomic sequencing samples from the study of Harr et al. 2016:
+
+|Accession Number | Genotype | Source location |
+| -------- | ------- | ------- |
+| ERR1124330 | | Czechia |
+| ERR1124331 | | Czechia |
+| ERR1124332 | | Czechia |
+| ERR1124333 | | Czechia |
+| ERR1124334 | | Czechia |
+| ERR1124336 | | Czechia |
+| ERR1124340 | | Kazakhstan |
+| ERR1124341 | | Kazakhstan |
+| ERR1124342 | | Kazakhstan |
+| ERR1124344 | | Kazakhstan |
+| ERR899393 | +/+ | Germany |
+| ERR899397 | +/t | Germany |
+| ERR899401 | +/+ | France |
+| ERR899402 | +/t | France |
+| ERR899403 | +/t | France |
+| ERR899404 | +/t | France |
+| ERR899405 | +/+ | France |
+| ERR899406 | +/+ | France |
+| SAMEA941304 | +/+ | India |
+| SAMEA941325 | +/+ | India |
+| SAMEA941333 | +/+ | India |
+| SAMEA941347 | +/+ | India |
+| SAMEA941348 | +/+ | India |
+| SAMEA941324 | +/+ | India |
 
 For each of the 12 t-carrier and 12 non-carrier sample from the study of Harr et al. 2016, we mapped the forward reads to the Ppp1r2 contig assembled from the reads extracted from t-haplotype-carrying haploid spermatids:
 
