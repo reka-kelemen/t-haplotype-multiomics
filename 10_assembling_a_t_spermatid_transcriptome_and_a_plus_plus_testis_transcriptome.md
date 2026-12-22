@@ -72,7 +72,7 @@ We mapped the contigs against the mouse transcriptome (GRCm39) and the *t*-haplo
     blat -out=blast8 Mus_musculus.GRCm39.cdna_and_ncrna_tSpecificTranscripts.fa 
     t_nt_assembly.fa.long TranscriptomeHits.blast
 
-Then we assigned contigs to the gene whose transcript they had their best BLAST score against, using our custom script *besthitblat.pl*, and a minimum alignment length of 200 basepairs. Contigs with an antisense alignment were annotated as the gene’s antisense version (e.g. GeneA-as).
+Then we assigned contigs to the gene whose transcript they had their best BLAST score against, using our custom script *besthitblat.pl*, and a minimum alignment length of 100 basepairs. Contigs with an antisense alignment were annotated as the gene’s antisense version (e.g. GeneA-as).
 
     perl besthitblat_blastScore.pl TranscriptomeHits_sorted.blast
     join -1 2 <(awk '$4>199' TranscriptomeHits_sorted.blast.besthit | sort -V -k2,2) 
