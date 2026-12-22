@@ -2,16 +2,16 @@ We used the following genomic sequencing samples from the study of Harr et al. 2
 
 |Accession Number | Genotype | Source location |
 | -------- | ------- | ------- |
-| ERR1124330 | | Czechia |
-| ERR1124331 | | Czechia |
-| ERR1124332 | | Czechia |
-| ERR1124333 | | Czechia |
-| ERR1124334 | | Czechia |
-| ERR1124336 | | Czechia |
-| ERR1124340 | | Kazakhstan |
-| ERR1124341 | | Kazakhstan |
-| ERR1124342 | | Kazakhstan |
-| ERR1124344 | | Kazakhstan |
+| ERR1124330 | +/t | Czechia |
+| ERR1124331 | +/t | Czechia |
+| ERR1124332 | +/+ | Czechia |
+| ERR1124333 | +/t | Czechia |
+| ERR1124334 | +/+ | Czechia |
+| ERR1124336 | +/+ | Czechia |
+| ERR1124340 | +/t | Kazakhstan |
+| ERR1124341 | +/+ | Kazakhstan |
+| ERR1124342 | +/+ | Kazakhstan |
+| ERR1124344 | +/t | Kazakhstan |
 | ERR899393 | +/+ | Germany |
 | ERR899397 | +/t | Germany |
 | ERR899401 | +/+ | France |
@@ -20,10 +20,10 @@ We used the following genomic sequencing samples from the study of Harr et al. 2
 | ERR899404 | +/t | France |
 | ERR899405 | +/+ | France |
 | ERR899406 | +/+ | France |
-| SAMEA941304 | +/+ | India |
-| SAMEA941325 | +/+ | India |
+| SAMEA941304 | +/t | India |
+| SAMEA941325 | +/t | India |
 | SAMEA941333 | +/+ | India |
-| SAMEA941347 | +/+ | India |
+| SAMEA941347 | +/t | India |
 | SAMEA941348 | +/+ | India |
 | SAMEA941324 | +/+ | India |
 
