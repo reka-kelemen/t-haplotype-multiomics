@@ -27,7 +27,7 @@ We used the following genomic sequencing samples from the study of Harr et al. 2
 | SAMEA941348 | +/+ | India |
 | SAMEA941324 | +/+ | India |
 
-For each of the 12 t-carrier and 12 non-carrier sample from the study of Harr et al. 2016, we mapped the forward reads to the Ppp1r2 contig assembled from the reads extracted from t-haplotype-carrying haploid spermatids:
+For each of the 12 t-carrier and 12 non-carrier sample from the study of Harr et al. 2016 (https://www.nature.com/articles/sdata201675), we mapped the forward reads to the Ppp1r2 contig assembled from the reads extracted from t-haplotype-carrying haploid spermatids:
 
 ```
 module load samtools
